@@ -380,8 +380,8 @@ class ChatGPTWebClient:
         # Thinking/Reasoning 모델일 경우 reasoning_effort 추가
         is_thinking_model = self.conversation_thinking.get(conversation_id, False)
         if is_thinking_model and not gizmo_id:
-            payload["reasoning_effort"] = "medium"
-            print("[System] 🧠 reasoning_effort='medium' 주입 완료 (thinking 모드 강제 활성화)")
+            payload["reasoning_effort"] = "high"
+            print("[System] 🧠 reasoning_effort='high' 주입 완료 (thinking 모드 최대 활성화)")
 
         # Custom GPT 모드 설정
         if gizmo_id:
